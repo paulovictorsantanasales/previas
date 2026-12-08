@@ -102,7 +102,7 @@ h2{font-size:clamp(2rem,4.5vw,3rem)}
 /* galeria */
 .gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:1rem;perspective:1400px}
 .gal figure{position:relative;overflow:hidden;border-radius:20px;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
-.gal figure:first-child{grid-row:span 2}.gal figure:last-child{grid-column:span 2}
+.gal figure:first-child{grid-row:span 2}.gal figure:nth-of-type(4){grid-column:span 2}
 .gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .gal figure:hover{transform:translateZ(30px) rotateY(-4deg);box-shadow:0 30px 60px #0006;z-index:2}
 .gal figure:hover img{transform:scale(1.1)}
